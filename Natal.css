@@ -432,12 +432,13 @@ section {
   place-items: center;
   width: 100%;
   min-height: 100%;
+  aspect-ratio:1/1;
   padding: 24px;
   overflow: hidden;
   border-radius: 50%;
   text-align: center;
   background-color: rgba(46, 204, 113, 0.28);
-  border: 1px solid rgba(46, 204, 113, 0.5);
+  border: px solid rgba(46, 204, 113, 0.5);
   color: #fff;
 }
 
