@@ -432,7 +432,7 @@ section {
   place-items: center;
   width: 75%;
   min-height: 75%;
-  padding: 75%;
+  padding: 50%;
   overflow: hidden;
   border-radius: 75%;
   text-align: center;
