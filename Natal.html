@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08251d">
+  <title>Feliz Natal - Uma Luz Para Todos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="Natal.css" rel="stylesheet">
+</head>
+<body>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <audio id="christmasMusic" loop preload="none">
+    <source src="Natal.mp3" type="audio/mpeg">
+  </audio>
+
+  <section class="entry-gate" id="entryGate" aria-labelledby="entryTitle">
+    <div class="entry-card">
+      <span class="kicker">Uma luz especial espera por você</span>
+      <h1 id="entryTitle">Entre para o Natal</h1>
+      <p>Digite seu apelido para acessar o site e receber sua mensagem personalizada.</p>
+      <form class="entry-form" id="entryForm">
+        <label for="nicknameInput">Seu apelido</label>
+        <input id="nicknameInput" name="nickname" type="text" autocomplete="nickname" placeholder="Como gosta de ser chamado?" required autofocus>
+        <button class="entry-submit" type="submit">Acessar o site</button>
+      </form>
+      <p class="entry-note">Qualquer apelido não vazio libera o acesso. Ele não funciona como senha.</p>
+    </div>
+  </section>
+
+  <nav aria-label="Navegação principal">
+    <a class="brand" href="#inicio">Natal</a>
+    <div class="nav-links">
+      <a href="#arvore">Árvore</a>
+      <a href="#mensagem">Mensagem</a>
+      <a href="#desejos">Desejos</a>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero" id="inicio">
+      <div class="hero-content reveal">
+        <div class="eyebrow">Com amor e luz</div>
+        <h1>Feliz <em>Natal</em></h1>
+        <p class="hero-text">
+          Que este dia seja repleto de abraços sinceros, momentos de união, mesas partilhadas e sorrisos em família. 
+          Que não faltem amor, saúde, paz e pequenos milagres que aqueçam os nossos corações. 
+          Que cada instante se transforme numa memória bonita para guardar. ❤️🎄
+        </p>
+        <a class="cta" href="#mensagem">Abrir meu coração <span>↓</span></a>
+      </div>
+    </header>
+
+    <section class="tree-section" id="arvore">
+      <div class="section-inner">
+        <div class="tree-heading reveal">
+          <span class="kicker">Um Natal para celebrar juntos</span>
+          <h2>A magia está em família.</h2>
+        </div>
+      </div>
+    </section>
+
+    <section id="mensagem">
+      <div class="section-inner story reveal">
+        <div class="star-card" aria-hidden="true">
+          <div class="christmas">
+            <span class="snowflake">❄</span>
+            <span class="snowflake">❄</span>
+            <span class="snowflake">❄</span>
+            <span class="big-star">🎄</span>
+            <span class="lights">✨ ⭐ ✨</span>
+            <p>Feliz Natal! ❤️</p>
+          </div>
+        </div>
+        <div>
+          <span class="kicker">Uma mensagem especial</span>
+          <h2>Que o amor de família ilumine o seu Natal. ❤️</h2>
+          <p>
+            O Natal é muito mais do que luzes e presentes. É tempo de união, amor, partilha e gratidão. 
+            É a oportunidade de valorizar quem está ao nosso lado, fortalecer os laços familiares e guardar no coração os momentos que realmente importam.
+          </p>
+          <p>
+            Que nesta época especial não faltem saúde, paz, harmonia e alegria em cada lar. 
+            Que Deus abençoe cada família, proteja aqueles que amamos e nos dê sempre motivos para permanecermos unidos, independentemente da distância.
+          </p>
+          <p>Que levemos connosco as boas recordações, aprendizados e esperança de dias melhores.</p>
+          <span class="signature">Com muito carinho, desejo a você e a toda a família <strong class="user-nickname"></strong> um Feliz Natal! 🎄❤️</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="wishes" id="desejos">
+      <div class="section-inner">
+        <div class="wishes-head reveal">
+          <div>
+            <span class="kicker">Três desejos para o coração</span>
+            <h2>Leve consigo o essencial.</h2>
+          </div>
+        </div>
+
+        <div class="wish-grid">
+          <article class="wish reveal">
+            <div class="wish-icon">♡</div>
+            <div>
+              <h3>Paz</h3>
+              <p>Que seus dias tenham silêncio suficiente para ouvir a própria esperança.</p>
+            </div>
+          </article>
+          <article class="wish reveal">
+            <div class="wish-icon">✦</div>
+            <div>
+              <h3>Esperança</h3>
+              <p>Que o futuro chegue com novas portas, caminhos suaves e motivos para acreditar.</p>
+            </div>
+          </article>
+          <article class="wish reveal">
+            <div class="wish-icon">☼</div>
+            <div>
+              <h3>Carinho</h3>
+              <p>Que haja amor perto, lembranças doces e alguém para dividir cada alegria. Que bom ter você aqui!</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gift">
+      <div class="section-inner reveal">
+        <span class="kicker">Um presente invisível</span>
+        <h2>Existe um desejo reservado só para você.</h2>
+        <input class="gift-toggle" id="giftToggle" type="checkbox" aria-label="Abrir presente">
+        <label class="gift-button" for="giftToggle"><span class="gift-open">Abrir<br>o presente</span><span class="gift-opened">Feliz Natal</span></label>
+        <div class="gift-message" id="giftMessage"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>CristoCCN © 2026</span>
+    <span>Feito com luz e carinho</span>
+  </footer>
+
+  <script>
+    const entryForm = document.getElementById("entryForm");
+    const nicknameInput = document.getElementById("nicknameInput");
+    const entryGate = document.getElementById("entryGate");
+    const christmasMusic = document.getElementById("christmasMusic");
+    const giftMessage = document.getElementById("giftMessage");
+    const giftToggle = document.getElementById("giftToggle");
+
+    const giftMessages = [
+      "Que você viva o próximo ano cercado de paz, saúde e sonhos realizados.",
+      "Que cada novo dia traga uma razão para sorrir e a força para seguir em frente.",
+      "Que a felicidade encontre seu lar e permaneça com você durante todo o ano.",
+      "Que seus sonhos ganhem caminhos novos e seus esforços sejam sempre recompensados.",
+      "Que nunca faltem luz nos momentos difíceis e pessoas queridas nos momentos felizes.",
+      "Que este Natal renove sua esperança e abra portas para muitas alegrias.",
+      "Que o amor da sua família acompanhe cada passo que você der.",
+      "Que o próximo ano seja leve, cheio de saúde e repleto de boas surpresas."
+    ];
+
+    function chooseGiftMessage() {
+      let lastIndex = -1;
+
+      try {
+        lastIndex = Number(localStorage.getItem("natal-last-gift"));
+      } catch {
+        lastIndex = -1;
+      }
+
+      let nextIndex = 0;
+      if (giftMessages.length > 1) {
+        do {
+          nextIndex = Math.floor(Math.random() * giftMessages.length);
+        } while (nextIndex === lastIndex);
+      }
+
+      try {
+        localStorage.setItem("natal-last-gift", String(nextIndex));
+      } catch {
+        // A alteração continua funcionando mesmo quando o armazenamento local está indisponível.
+      }
+
+      giftMessage.textContent = giftMessages[nextIndex];
+    }
+
+    entryForm.addEventListener("submit", event => {
+      event.preventDefault();
+      const nickname = nicknameInput.value.trim().replace(/\s+/g, " ");
+      if (!nickname) {
+        nicknameInput.value = "";
+        nicknameInput.reportValidity();
+        return;
+      }
+
+      document.querySelectorAll(".user-nickname").forEach(message => {
+        message.textContent = nickname;
+      });
+
+      chooseGiftMessage();
+      giftToggle.checked = false;
+      entryGate.hidden = true;
+      document.body.classList.add("access-granted");
+
+      christmasMusic.play().catch(() => {
+        console.warn("A música não pôde ser reproduzida. Verifique se o arquivo Natal.mp3 está na pasta do site.");
+      });
+    });
+  </script>
+</body>
+</html>
