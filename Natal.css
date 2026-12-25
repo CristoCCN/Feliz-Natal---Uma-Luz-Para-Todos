@@ -434,7 +434,7 @@ section {
   min-height: 75%;
   padding: 20px 22px;
   overflow: hidden;
-  border-radius: 0px;
+  border-radius: 50%;
   text-align: center;
   background-color: rgba(46, 204, 113, 0.28);
   border: 1px solid rgba(46, 204, 113, 0.5);
