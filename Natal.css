@@ -430,8 +430,8 @@ section {
   z-index: 2;
   display: grid;
   place-items: center;
-  width: 75%;
-  min-height: 75%;
+  width: 100%;
+  min-height: 100%;
   padding: 24px;
   overflow: hidden;
   border-radius: 50%;
